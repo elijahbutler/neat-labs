@@ -38,6 +38,10 @@ Not yet checked: a screen reader pass, and what happens when `specimen.css` fail
 | S02 | Take over neatlabs.design | Done 2026-09-26. The existing Coolify app was repointed here, keeping the domain and the waitlist volume; pushes to `main` deploy |
 | S03 | Link to the editor app once sign-in exists | Planned. The editor is private and has no sign-in yet |
 
+## Catalogue changes
+
+- 0.2.0, 2026-12-25: added the Almanac style, light and dark.
+
 ## Next
 
 - Screen reader pass with VoiceOver.

@@ -1,0 +1,71 @@
+{
+  "id": "almanac",
+  "name": "Almanac",
+  "summary": "Warm paper with near-black actions and an old-style serif for headings. Suits places, hosting, and family tools.",
+  "colors": {
+    "light": {
+      "canvas": "#F5F0E6",
+      "surface": "#FFFCF5",
+      "ink": "#241F18",
+      "muted": "#675D4F",
+      "line": "#E3DACA",
+      "accent": "#241F18",
+      "accent-ink": "#FFFCF5",
+      "focus": "#2F5D8C"
+    },
+    "dark": {
+      "canvas": "#17140F",
+      "surface": "#221E17",
+      "ink": "#F3EDE1",
+      "muted": "#B5AB99",
+      "line": "#3B352B",
+      "accent": "#F3EDE1",
+      "accent-ink": "#1A1610",
+      "focus": "#8FB8E8"
+    }
+  },
+  "typography": {
+    "display": {
+      "family": "Newsreader",
+      "stack": "\"Newsreader\", ui-serif, Georgia, serif",
+      "weights": [600],
+      "license": "SIL Open Font License 1.1",
+      "load": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&display=swap"
+    },
+    "sans": {
+      "family": "System sans",
+      "stack": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weights": [400, 500, 600],
+      "license": "Operating system font. Nothing is downloaded or redistributed.",
+      "load": null
+    },
+    "mono": {
+      "family": "System mono",
+      "stack": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "weights": [400],
+      "license": "Operating system font. Nothing is downloaded or redistributed.",
+      "load": null
+    }
+  },
+  "radius": "8px",
+  "spacing": { "base": "4px", "sectionY": "88px" },
+  "guidelines": {
+    "do": [
+      "Use the ink color for the main action, so photos and drawings bring the color.",
+      "Set page titles and place names in Newsreader. Keep lists, forms, and labels in the system sans.",
+      "Write statuses as plain words, and add color only when something needs attention."
+    ],
+    "dont": [
+      "Don't add a bright accent. Use Paper if a design needs one.",
+      "Don't set text smaller than 20px in Newsreader; its thin strokes get hard to read on screens."
+    ]
+  },
+  "inferred": [],
+  "provenance": {
+    "author": "Neat Labs",
+    "origin": "original",
+    "license": "MIT",
+    "evidence": "Written for this repository on 2026-12-25. Colors and rules are original. Newsreader is referenced, not bundled, and is licensed separately under the SIL Open Font License 1.1.",
+    "permittedUses": ["copy", "modify", "redistribute", "commercial use"]
+  }
+}

@@ -73,7 +73,7 @@ describe("MCP over Streamable HTTP", () => {
     expect(themed.unresolved.map((u: { token: string }) => u.token)).toContain("--nl-focus");
     const oldBrand = await client.callTool({ name: "theme_component", arguments: { type: "cta", id: "band", brand: "linear" } });
     expect(oldBrand.isError).toBe(true);
-    expect(text(oldBrand)).toContain("Available styles: harbor, paper, signal");
+    expect(text(oldBrand)).toContain("Available styles: almanac, harbor, paper, signal");
     await client.close();
   });
 
