@@ -4,7 +4,7 @@ The public site at neatlabs.design: the marketing pages and waitlist for the Nea
 
 - **Components** are copyable source files: no imports, no client JavaScript, styled through `--nl-*` CSS variables. Every one is rendered on the site before you copy it.
 - **Styles** set those variables: color roles for light and dark, type with font licenses, radius, section spacing, and written do and don't rules. When a style leaves a value out, the site and the MCP server say so. They don't fill it in.
-- **Every item has a permission record.** See [PROVENANCE.md](PROVENANCE.md). Catalogue 0.1.0 has 7 components and 3 styles, all written for this repository.
+- **Every item has a permission record.** See [PROVENANCE.md](PROVENANCE.md). Catalogue 0.2.0 has 7 components and 4 styles, all written for this repository.
 
 The library is a set of references. The editor and your own agents should adapt a component to the components and tokens a project already has, not paste it in unchanged.
 

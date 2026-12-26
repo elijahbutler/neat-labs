@@ -2,7 +2,7 @@
 
 Every component and style in this repository has a permission record in its own file (`provenance` in `meta.json` or the style JSON). The loader refuses to publish an item without one, and refuses a third-party item without a source URL. This page lists what is in the current release.
 
-## Catalogue 0.1.0
+## Catalogue 0.2.0
 
 | Item | Kind | Author | Origin | License | Evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Every component and style in this repository has a permission record in its own 
 | `faq-disclosure` | component | Neat Labs | original | MIT | Written for this repository on 2026-09-25 |
 | `cta-band` | component | Neat Labs | original | MIT | Written for this repository on 2026-09-25 |
 | `paper` | style | Neat Labs | original | MIT | Written for this repository on 2026-09-25 |
+| `almanac` | style | Neat Labs | original | MIT | Written for this repository on 2026-12-25 |
 | `harbor` | style | Neat Labs | original | MIT | Written for this repository on 2026-09-25 |
 | `signal` | style | Neat Labs | original | MIT | Written for this repository on 2026-09-25 |
 
@@ -26,6 +27,7 @@ Styles name fonts but don't ship them.
 | Font | Used by | License | How it's used |
 | --- | --- | --- | --- |
 | Fraunces | `paper` display | SIL Open Font License 1.1 | Loaded from Google Fonts by a `<link>` tag the package lists |
+| Newsreader | `almanac` display | SIL Open Font License 1.1 | Loaded from Google Fonts by a `<link>` tag the package lists |
 | Inter | `harbor` display and body | SIL Open Font License 1.1 | Named only. Not loaded; the stack falls back to the system sans |
 | Arial Black, Helvetica Neue | `signal` | Proprietary system fonts | Named only. Used where the viewer's device has them |
 | System UI and monospace faces | all | Operating system | Nothing downloaded |
